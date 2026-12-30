@@ -1,0 +1,43 @@
+FILES:
+src/app/api/arsenal/route.ts
+src/app/api/health/route.ts
+src/app/api/runs/[id]/finish/route.ts
+src/app/api/runs/route.ts
+src/app/api/session/route.ts
+src/app/api/vk/payments/route.ts
+src/app/globals.css
+src/app/layout.tsx
+src/app/page.tsx
+src/components/Battle.tsx
+src/components/GameApp.tsx
+src/components/ui.tsx
+src/db/index.ts
+src/db/schema.ts
+src/game/config.ts
+src/game/engine.ts
+src/game/render.ts
+src/game/types.ts
+src/lib/client.ts
+src/server/auth.ts
+src/server/store.ts
+---NEXT---
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {};
+
+export default nextConfig;
+---SCRIPTS---
+{"dev": "next dev", "build": "next build", "start": "next start", "lint": "eslint .", "typecheck": "tsc --noEmit"}
+---DEPS---
+@fontsource-variable/rubik:^6.0.0, @fontsource/rubik-wet-paint:^6.0.0,
+@vkontakte/vk-bridge:^3.1.0, dotenv:17.3.1, drizzle-orm:0.45.2,
+next:16.4.6, pg:8.20.0, react:19.2.6, react-dom:19.2.6
+---VK---
+src/app/api/vk/payments/route.ts: import { verifyPaymentSig, vkAppId, vkSecret } from "@/
+src/app/api/vk/payments/route.ts: const secret = vkSecret();
+src/app/api/vk/payments/route.ts: return fail(1, "Payments are not configured: VK_APP_SEC
+src/app/api/vk/payments/route.ts: const appId = vkAppId();
+src/app/api/vk/payments/route.ts: vkUserId: userId,
+src/app/api/vk/payments/route.ts: console.error("[vk payments]", error);
+src/components/GameApp.tsx: import { api, initVk, messageOf, showLaserOrder } from 
+src/components/GameApp.tsx: void initVk();

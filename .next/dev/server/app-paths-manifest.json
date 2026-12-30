@@ -1,0 +1,6 @@
+{
+  "/api/runs/[id]/finish/route": "app/api/runs/[id]/finish/route.js",
+  "/api/runs/route": "app/api/runs/route.js",
+  "/api/session/route": "app/api/session/route.js",
+  "/page": "app/page.js"
+}
